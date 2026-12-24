@@ -4,7 +4,7 @@
 
 A cosy Android game where your real steps feed a little forest spirit.
 
-## [Download SpryteStep](https://github.com/krid1990-commits/Sprytestep-download/releases/latest/download/SpryteStep.apk)
+## [Download SpryteStep](https://github.com/krid1990-commits/Sprytestep-download/raw/main/SpryteStep.apk)
 
 ### How to install it
 
